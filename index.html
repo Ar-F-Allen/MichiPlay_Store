@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>MichiPlay_Store</title>
 
     <link 
@@ -13,17 +13,111 @@
     />    
 </head>
 
-<body>
+<body class="bg-light d-flex flex-column min-vh-100">
 
+    
     <header>
-        <nav>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">MichiPlay Store</a>
+                <button
+                class="navbar-toggler"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"             
+                >
+                <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Productos</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Carrito
+                            <span id="cart-count" class="badge bg-danger">0</span>
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+
 
         </nav>
     </header>
-    
 
+    <h1 class="text-center mb-4">Juguetes para que tu Michi te ame</h1>
 
-    <footer></footer>
+    <section class="row mt-4">
+
+        <article class="col-12 col-sm-6 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Insectos con movimiento.jpg" alt="imagen 1" class="card-img-top" width="" height="">
+                <div class="card-body">
+                    <h5 class="card-title">Insectos con Movimiento</h5>
+                    <p class="card-text">$3.990</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Pez con movimiento para Gatos.jpg" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Pez con Movimiento</h5>
+                    <p class="card-text">$2.990</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Tunel Plegable 3-Way para Gatos.jpg" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Tunel Plegable</h5>
+                    <p class="card-text">$7.990</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Raton con Autopropulsado.jpg" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Ratón Autopropulsado</h5>
+                    <p class="card-text">$4.390</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Varita de Felpa y Plumas para Gatos.jpg" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Varita de Felpa y Plumas</h5>
+                    <p class="card-text">$2.990</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <img src="./assets/img/Rueda de Ejercicio y Diversion para Gatos.jpg" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Rueda de Ejercicio y Diversion</h5>
+                    <p class="card-text">$168.990</p>
+                    <button class="btn btn-primary add">Agregar al carrito</button>
+                </div>
+            </div>
+        </article>
+
+    </section>
+
+    <footer>
+
+    </footer>
     
     
     
