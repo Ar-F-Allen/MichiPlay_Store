@@ -1,0 +1,39 @@
+
+.producto-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+.card{
+    background-color: rgb(218, 206, 227);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+footer ul {
+    list-style: none; /* quita los puntos de la lista*/
+    padding: 0;
+    margin: 0;
+}
+
+#ir-arriba {
+    display: none; /*oculto*/
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 1000;
+}
